@@ -1,4 +1,4 @@
-#  SCHMITT TRIGGER USING CMOS
+#  [SCHMITT TRIGGER USING CMOS](https://github.com/YashEkhande04/SchmittTriggerCMOS.git)
 ____________________________________________________________________________________________________________________________________________
 This page consists the design and characteristic analysis of CMOS based Schmitt Trigger .To determine its use and its utility along with performance and efficiency pre-layout analysis has carried out.
 
@@ -22,13 +22,13 @@ Temperature can significantly impact signal levels and thresholds in electronic 
 
 
 
-## Circuit Diagram for this IP
+## [Circuit Diagram for this IP](https://github.com/YashEkhande04/SchmittTriggerCMOS/tree/2cd60a62bca026acd2cf42a097ae0b9fd9f1507c/Schematics%20Final)
 
 ***
 ![Screenshot from 2024-11-04 21-35-51](https://github.com/user-attachments/assets/406c1604-1d69-4923-9ba5-7a261992bf88)
 
 
-## Parameters for IP
+## [Parameters of IP](https://github.com/YashEkhande04/SchmittTriggerCMOS/tree/7a235c7304e8f03cfc1d6367c1a742f3c3c2ba90/DOCUMENTS/Final%20results%20in%20form%20of%20excel)
 
 ***
 1)Output characteristics with respect to temperature changes.(Transient analysis) 
@@ -44,7 +44,7 @@ TEMPERATURE | VDD | VIN | VOUT | ALL 130nm
 
 
 
-## Pre-layout Simulations
+## [Pre-Layout Simulations](https://github.com/YashEkhande04/SchmittTriggerCMOS/tree/7a235c7304e8f03cfc1d6367c1a742f3c3c2ba90/Images)
 
 ***
 AT 10'C
@@ -158,7 +158,7 @@ and repeat make and make install steps.
  
 `$  sudo apt-get install -y ngspice`
 
-## Run Simulations
+## [Run Simulations](https://github.com/YashEkhande04/SchmittTriggerCMOS/tree/7a235c7304e8f03cfc1d6367c1a742f3c3c2ba90/SIMULATIONS(Final))
 
 ***
 1)For output characteristics
@@ -181,6 +181,21 @@ open file location where the `.spice` file is present and run
 
 **NOTE**- To investigate the output voltage characteristics under different configurations, data files (Vouth_data.txt, Vouth_data2.txt, and Vouth_data3.txt) are collected and stored in their respective directories.
 
+
+
+## Types of SCHMITT TRIGGER
+
+***
+
+1. Inverting Schmitt Trigger
+
+    In this type, the output is the inverse of the input signal. When the input exceeds the upper threshold voltage, the output switches low, and when it falls below the lower threshold, the output switches high.
+    Applications: Often used to clean up noisy input signals from sensors or switches, as the inversion and hysteresis help stabilize the output against fluctuations.
+
+2. Non-Inverting Schmitt Trigger
+
+    In a non-inverting Schmitt trigger, the output signal has the same polarity as the input. The output goes high when the input surpasses the upper threshold and goes low when it drops below the lower threshold.
+    Applications: Commonly used in waveform shaping and to convert analog signals into stable digital pulses without inversion.
 
 
 ## Future Scope
