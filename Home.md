@@ -54,6 +54,10 @@ AT 10'C
 ![Screenshot from 2024-11-04 22-04-24](https://github.com/user-attachments/assets/26650b11-49ce-433b-826e-f51f07cfe617)
 
 AT 20'C
+
+![20'c trans](https://github.com/user-attachments/assets/369d6dea-3adc-4ce5-87ca-da38127da56b)
+
+
 ![20'C](https://github.com/user-attachments/assets/773bfbaf-fc8c-49c9-a1b6-42f11b5864eb)
 
 
