@@ -72,6 +72,36 @@ The effects of temperature, particularly at 10°C and 20°C, are clearly visible
 
 2)Hystersis 
 
+1st parameters | VDD | L | W | T | Vth+
+-- | -- | -- | -- | -- | --
+PMOS | 5 | 1 | 3 | 2.18s | 3.584312V
+PMOS | 5 | 1 | 3
+PMOS | 5 | 1 | 3
+NMOS | 5 | 1 | 5
+NMOS | 5 | 2 | 5
+NMOS | 5 | 3 | 5
+
+
+![VTH1](https://github.com/user-attachments/assets/e8f779bd-cd16-4489-821d-1cf7ffd4ebd4)
+
+
+2nd  parameters | VDD | L | W | T | Vth+
+-- | -- | -- | -- | -- | --
+PMOS | 5 | 3 | 2 | 3.61s | 3.424081V
+PMOS | 5 | 4 | 2
+PMOS | 5 | 5 | 3
+NMOS | 5 | 3 | 1
+NMOS | 5 | 3 | 1
+NMOS | 5 | 3 | 2
+
+
+![2nd parameter hystersis](https://github.com/user-attachments/assets/c4f8f38d-a657-4991-862e-551216982a7a)
+
+
+
+
+
+
 
 
 
