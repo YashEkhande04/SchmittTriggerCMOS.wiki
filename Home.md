@@ -182,6 +182,32 @@ open file location where the `.spice` file is present and run
 **NOTE**- To investigate the output voltage characteristics under different configurations, data files (Vouth_data.txt, Vouth_data2.txt, and Vouth_data3.txt) are collected and stored in their respective directories.
 
 
+## Characteristics 
+
+***
+
+1. Hysteresis
+
+    A Schmitt trigger has two threshold voltages: an upper threshold and a lower threshold.
+    When the input signal exceeds the upper threshold, the output switches to one state (e.g., high), and it doesn’t switch back until the input falls below the lower threshold.
+    This characteristic prevents the output from rapidly switching states due to minor fluctuations in the input (e.g., noise), providing stable output transitions.
+
+2. Noise Immunity
+
+    Due to hysteresis, the Schmitt trigger is immune to noise within the threshold range, allowing it to handle noisy or fluctuating signals effectively.
+    This makes it ideal for cleaning up noisy analog inputs and converting them into stable digital signals.
+
+3. Sharp and Fast Transitions
+
+    The Schmitt trigger creates sharp transitions from high to low or low to high output states, regardless of how slowly or irregularly the input signal changes.
+    This property is essential for converting slow or varying signals into clean digital pulses or square waves.
+
+4. Bistable Operation
+
+    A Schmitt trigger operates as a bistable circuit with two stable states: high and low output.
+    It changes states only when the input crosses the threshold values, making it suitable for memory and latching applications.
+
+
 
 ## Types of SCHMITT TRIGGER
 
