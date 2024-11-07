@@ -1,0 +1,1 @@
+ Thank you for visiting my repository! Feel free to explore, contribute, and learn about the Schmitt Trigger and its unique characteristics. Your feedback and support are always appreciated!
